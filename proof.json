@@ -1,0 +1,22 @@
+{
+  "network": "stellar-testnet",
+  "buyer": "GDG5HKI3MB57P65UQWFEHA6SREMPWJSN7K4VHKJOWMUOHPTPKCNSZYRB",
+  "seller": "GAH3ENBWBXBHLYSD6BCKTXSUB24POPIIVXXRFRTASNTCKXX675H7DTNK",
+  "happy_path": {
+    "amount_xlm": "5",
+    "deliverable_sha256": "7263aaa1ed056ddb3760434b0fb6140b047ab666ab5cb36c6df6a31ca77d731b",
+    "lock_tx": "243954bce01d35080d35737ac8a3e446fa0d39715b57a0a745c71f318ec2f986",
+    "claim_tx": "b0cb6cc048b3e150c4ff4e3c8867d5de2405999f6d2e183b58940cdd9706d713",
+    "explorer_lock": "https://stellar.expert/explorer/testnet/tx/243954bce01d35080d35737ac8a3e446fa0d39715b57a0a745c71f318ec2f986",
+    "explorer_claim": "https://stellar.expert/explorer/testnet/tx/b0cb6cc048b3e150c4ff4e3c8867d5de2405999f6d2e183b58940cdd9706d713"
+  },
+  "refund_path": {
+    "amount_xlm": "5",
+    "deliverable_sha256": "a6db40e2e433e6c045be8c17aec4ee6fbdeef864ab2f5e0d36735f89bb76b013",
+    "deadline_seconds": 25,
+    "lock_tx": "efb0f8aadfa906a4622daafdd54df32749984938d901f07b8dc4d0dfd17291ad",
+    "refund_tx": "35726248d5a19f9149fcdc80b82e483f37c9f65fe4f108b7578615eb0c02da8b",
+    "explorer_lock": "https://stellar.expert/explorer/testnet/tx/efb0f8aadfa906a4622daafdd54df32749984938d901f07b8dc4d0dfd17291ad",
+    "explorer_refund": "https://stellar.expert/explorer/testnet/tx/35726248d5a19f9149fcdc80b82e483f37c9f65fe4f108b7578615eb0c02da8b"
+  }
+}
